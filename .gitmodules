@@ -1,0 +1,6 @@
+[submodule "Altium Designer"]
+	path = Altium Designer
+	url = ./Altium Designer/
+[submodule "STM32CubeIDE"]
+	path = STM32CubeIDE
+	url = ./STM32CubeIDE/
